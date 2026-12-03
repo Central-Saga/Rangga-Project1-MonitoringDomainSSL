@@ -12,6 +12,72 @@ login seed berhasil. Prosedur lengkap ada di bawah.
 
 ---
 
+## Screenshot Aplikasi (Project 1)
+
+Berikut tangkapan layar halaman utama aplikasi web Sistem Monitoring Domain, Hosting & SSL (`http://localhost:3000`):
+
+### 1. Halaman Masuk (Login)
+
+![Screenshot Halaman Masuk (Login)](docs/screenshots/01-login.png)
+
+Tampilan halaman autentikasi dengan pilihan akun demo Admin, Staff, dan Client.
+
+### 2. Halaman Pendaftaran (Register)
+
+![Screenshot Halaman Pendaftaran (Register)](docs/screenshots/02-register.png)
+
+Tampilan form pembuatan akun baru untuk pengguna sistem monitoring.
+
+### 3. Dashboard Monitoring
+
+![Screenshot Dashboard Monitoring](docs/screenshots/03-dashboard.png)
+
+Tampilan Dashboard Monitoring yang menampilkan ringkasan total aset, kesehatan aset, grafik per tipe, dan countdown kedaluwarsa.
+
+### 4. Manajemen Klien
+
+![Screenshot Manajemen Klien](docs/screenshots/04-klien.png)
+
+Tampilan daftar klien beserta aksi tambah, ubah, dan hapus data klien.
+
+### 5. Manajemen Proyek
+
+![Screenshot Manajemen Proyek](docs/screenshots/05-proyek.png)
+
+Tampilan daftar proyek milik setiap klien beserta jumlah aset infrastruktur.
+
+### 6. Daftar Aset Infrastruktur
+
+![Screenshot Daftar Aset Infrastruktur](docs/screenshots/06-aset-infrastruktur.png)
+
+Tampilan daftar aset domain, hosting, SSL, dan VPS lengkap dengan status serta masa aktif.
+
+### 7. Detail Aset (`gleichner.com`)
+
+![Screenshot Detail Aset](docs/screenshots/07-detail-aset.png)
+
+Tampilan informasi lengkap aset beserta riwayat perpanjangan yang pernah dilakukan.
+
+### 8. Form Catat Perpanjangan
+
+![Screenshot Form Catat Perpanjangan](docs/screenshots/08-form-perpanjangan.png)
+
+Tampilan dialog untuk mencatat perpanjangan aset beserta biaya dan invoice.
+
+### 9. Notifikasi Kedaluwarsa
+
+![Screenshot Notifikasi Kedaluwarsa](docs/screenshots/09-notifikasi-kedaluwarsa.png)
+
+Tampilan daftar alert H-30, H-7, dan EXPIRED untuk aset yang mendekati kedaluwarsa.
+
+### 10. Manajemen Pengguna
+
+![Screenshot Manajemen Pengguna](docs/screenshots/10-manajemen-pengguna.png)
+
+Tampilan pengelolaan akun admin, staff, dan client beserta hak aksesnya.
+
+---
+
 ## 1. Eksekusi bersih Project 1 (≤ 15 menit) — Opsi A: Docker Compose
 
 ### Prasyarat
@@ -170,6 +236,7 @@ dan CI GitHub Actions (Pint + PHPUnit + Vite build) aktif.
 ├── backend/          # Project 1 — API Laravel
 ├── frontend/         # Project 1 — UI Next.js
 ├── docs/
+│   ├── screenshots/  # Tangkapan layar aplikasi Project 1
 │   ├── AUDIT.md      # Akun uji, endpoint, status verifikasi (audit 496)
 │   ├── PRD.md        # Kebutuhan + AC-01 … AC-09
 │   └── AUDIT-EVIDENCE.md  # Bukti temuan v1.1 yang sudah stale
